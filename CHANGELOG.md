@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.11.7 (2026-12-01)
+
+### Other
+
+- Fixes and improvements.
+
+Documentation: https://docs.teaflask.com/assistant-ui
+
+
 ## 0.11.6 (2026-11-19)
 
 ### Other
